@@ -1410,18 +1410,17 @@ function buildBelt(items,folder,id){
 
 /* ===================== ENHANCED GALLERY WITH 3D EFFECTS ===================== */
 const SLIDES = [
-  {f:'01_CT_Cooling_Unit_Service.webp', h:'CT Cooling Unit Service', sub:'Engineer removing a CT scanner cooling unit using a hoist arm'},
-  {f:'02_MRI_RF_Coil_Assembly.webp', h:'MRI RF Coil Installation', sub:'Technician fitting an RF coil component into its housing'},
-  {f:'03_CT_Gantry_Internal_Repair.webp', h:'CT Gantry Internal Repair', sub:'Engineer servicing internal drive components inside an open CT gantry'},
-  {f:'04_Component_Heat_Treatment.webp', h:'Component Heat Treatment', sub:'Heat-gun treatment applied to a large cylindrical imaging component'},
-  {f:'05_MRI_Bore_Installation.webp', h:'MRI Bore Installation', sub:'Two engineers fitting a component into an MRI scanner bore housing'},
-  {f:'06_Ultrasound_Console_Operation.webp', h:'Ultrasound Console Operation', sub:'Technician operating the control panel of an ultrasound machine'},
+  {f:'01_CT_Cooling_Unit_Service.webp', h:'CT X-Ray Tube Replacement', sub:'Engineer removing a CT scanner cooling unit using a hoist arm'},
+  {f:'02_MRI_RF_Coil_Assembly.webp', h:'MRI Cold Head Replacement', sub:'Engineer replacing the cryogenic cold head assembly in an MRI magnet system'},
+  {f:'04_Component_Heat_Treatment.webp', h:'MRI Helium Cooling System Maintenance', sub:'Engineer servicing the cryogenic cooling system of an MRI magnet'},
+  {f:'05_MRI_Bore_Installation.webp', h:'MRI System Replacement', sub:'Two engineers installing a complete MRI scanner bore assembly during system upgrade'},
+  {f:'06_Ultrasound_Console_Operation.webp', h:'Ultrasound Console Operation', sub:'Engineer operating the control panel of an ultrasound machine'},
   {f:'07_GE_MRI_Installation_Front.webp', h:'GE MRI Installation', sub:'Front view of a GE MRI scanner during on-site installation'},
-    {f:'08_MRI_Front_Cover_Fitting.webp', h:'MRI Front Cover Fitting', sub:'Two technicians fitting the front cowling onto an MRI scanner'},
+  {f:'08_MRI_Front_Cover_Fitting.webp', h:'MRI Front Cover Fitting', sub:'Two engineers fitting the front cowling onto an MRI scanner'},
   {f:'10_Xray_Control_Head_Display.webp', h:'X-Ray Control Head Display', sub:'X-ray tube head control panel showing SID 100 cm setting'},
   {f:'11_Xray_Wall_Bucky_Unit.webp', h:'Wall Bucky Unit', sub:'Wall-mounted X-ray detector unit with exposure-field display'},
   {f:'12_CT_Gantry_Ring_Service.webp', h:'CT Gantry Ring Service', sub:'Engineer servicing the detector ring inside an open CT scanner gantry'},
-  {f:'13_Multimeter_Wiring_Check.webp', h:'Wiring Diagnostics', sub:'Technician testing internal wiring with a multimeter on an imaging system electronics rack'},
+  {f:'13_Multimeter_Wiring_Check.webp', h:'MRI RF Cabinet Wiring Diagnostics', sub:'Engineer testing internal wiring and signal connections in the RF cabinet of a Vantage MRI system using a multimeter'},
   {f:'14_MRI_Signa_Explorer_Service.webp', h:'GE SIGNA Explorer Service', sub:'Engineer working on a GE SIGNA Explorer MRI scanner patient table'},
   {f:'17_Xray_Room_Overview.webp', h:'X-Ray Suite Overview', sub:'General view of a completed digital X-ray suite with table and wall stand'},
   {f:'18_Xray_Tube_Head_Unwrapped.webp', h:'X-Ray Tube Head Installation', sub:'Close-up of a newly installed X-ray tube head and collimator assembly'},
@@ -1429,20 +1428,20 @@ const SLIDES = [
   {f:'21_Xray_Tube_Head_SID70.webp', h:'Tube Head Setup at SID 70', sub:'X-ray tube head display showing an SID of 70 cm during setup'},
   {f:'22_Xray_Tube_Head_Angle_Display.webp', h:'Tube Head Angle Settings', sub:'Close-up of the X-ray tube head control panel showing SID and angle readings'},
   {f:'23_Xray_Room_Front_View.webp', h:'Front View of X-Ray Room', sub:'Front view of a completed X-ray room with table and overhead tube stand'},
-  {f:'24_Xray_Column_Installation.webp', h:'Overhead Column Installation', sub:'Technician installing the overhead column of an X-ray system, components still wrapped'},
+  {f:'24_Xray_Column_Installation.webp', h:'Overhead Column Installation', sub:'Engineer installing the overhead column of an X-ray system, components still wrapped'},
   {f:'25_Xray_Room_Completed.webp', h:'Completed X-Ray Suite', sub:'Finished X-ray suite with accent ceiling lighting and control panel'},
-  {f:'26_GE_BrightSpeed_CT_Install.webp', h:'GE BrightSpeed CT Installation', sub:'Technician beside a GE BrightSpeed CT scanner during room installation'},
   {f:'27_CT_Slip_Ring_Internal_Service.webp', h:'CT Slip Ring Service', sub:'Engineer servicing the open slip-ring assembly of a CT scanner gantry'},
   {f:'26-Engr_Younas_Qureshi_Field_Service_1.jpg', h:'Engr. Younas Qureshi - X-Ray Tube Service', sub:'X-ray tube head maintenance and calibration procedures'},
   {f:'27-Engr_Younas_Qureshi_Field_Service_2.jpg', h:'Engr. Younas Qureshi - X-Ray System Service', sub:'X-ray tube assembly and system diagnostics'},
   {f:'28-Engr_Younas_Qureshi_Field_Service_3.jpg', h:'Engr. Younas Qureshi - Expert Field Engineering', sub:'On-site technical excellence and equipment support'},
   {f:'29-Engr_Younas_Qureshi_Field_Service_4.jpg', h:'Engr. Younas Qureshi - Technical Support', sub:'Professional field service and system optimization'},
-  {f:'30-Advanced_Medical_Imaging_Installation_1.jpg', h:'State-of-the-Art CT Scanner Installation', sub:'Latest generation CT scanner deployment and room setup'},
+  {f:'30-Advanced_Medical_Imaging_Installation_1.jpg', h:'CT Scanner Delivery & Transportation', sub:'Secure packaging and delivery of advanced CT imaging equipment'},
   {f:'31-Advanced_Medical_Imaging_Installation_2.jpg', h:'Professional Medical Equipment Deployment', sub:'Expert installation of advanced diagnostic imaging systems'},
   {f:'32-Advanced_Medical_Imaging_Installation_3.jpg', h:'Advanced Diagnostic Imaging System Setup', sub:'Comprehensive system configuration and testing'},
   {f:'33-Advanced_Medical_Imaging_Installation_4.jpg', h:'Expert CT Scanner Room Configuration', sub:'Complete imaging suite installation and commissioning'},
   {f:'34-Advanced_Medical_Imaging_Installation_5.jpg', h:'Precision Medical Technology Installation', sub:'Professional deployment of cutting-edge imaging equipment'}
 ];
+
 
 const track = document.getElementById('gtrack');
 const dotsWrap = document.getElementById('gdots');
