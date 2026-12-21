@@ -3,6 +3,8 @@
 .pm-topbar{background:#020e1c;color:#B0BDCD;font-size:12px;border-bottom:1px solid rgba(0,229,255,.10)}
 .pm-topbar-in{max-width:1500px;margin:0 auto;padding:8px 32px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:6px 24px}
 .pm-tb-left{display:flex;gap:24px;flex-wrap:wrap}
+.pm-tb-left>span{display:inline-flex;align-items:center}
+.pm-tb-ico{width:13px;height:13px;fill:#00E5FF;margin-right:5px;flex:none;opacity:.9}
 .pm-topbar a{color:#00E5FF;text-decoration:none;transition:opacity .2s}
 .pm-topbar a:hover{opacity:.7}
 .pm-header{position:sticky;top:0;z-index:9999;background:#031428;box-shadow:0 4px 24px rgba(0,0,0,.35);border-bottom:1px solid rgba(0,229,255,.12)}
