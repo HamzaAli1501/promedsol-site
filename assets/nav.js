@@ -21,6 +21,7 @@
         ['operations-partnership.html', 'Equipment Rental & Partnership', 'Flexible solutions']
       ]
     },
+    { label: 'ProMED Connect', href: 'promed-connect.html', pages: ['promed-connect.html'] },
     { label: 'Team Members', href: 'team-expertise.html', pages: ['team-expertise.html'] },
     { label: 'Contact', href: 'contact-support.html', pages: ['contact-support.html'] }
   ];
